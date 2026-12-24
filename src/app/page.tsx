@@ -6,10 +6,12 @@ import { BenefitsSection } from "@/components/sections/BenefitsSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { HuitzoHomeCtaDemo } from "@/components/sections/HuitzoHomeCtaDemo";
+import { ChristmasBanner } from "@/components/sections/ChristmasBanner";
 
 export default function HomePage() {
   return (
     <>
+      <ChristmasBanner />
       <HomeHero />
       <TrustStrip />
       <AboutPreview />
